@@ -2,7 +2,7 @@
 
 > Visualisasi gempa bermagnitudo 5,0 ke atas di Indonesia (2021–2025) berdasarkan data USGS Earthquake Catalog.
 
-🌐 Demo: _(isi setelah deploy)_
+🌐 Demo: https://visualisasi-data-gempa.vercel.app/
 
 ## Isi Dashboard
 
